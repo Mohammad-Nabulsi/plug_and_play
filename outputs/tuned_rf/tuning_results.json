@@ -1,0 +1,9 @@
+{
+  "best_params": {
+    "model__max_depth": 2,
+    "model__n_estimators": 20
+  },
+  "best_cv_score": -57119.06160507906,
+  "holdout_score": -31863.508186249444,
+  "scoring": "neg_root_mean_squared_error"
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "examples/mock_ames_10.csv",
+  "target": "SalePrice",
+  "task": "regression",
+  "model_name": "random_forest",
+  "model_params": {
+    "n_estimators": 20,
+    "random_state": 42
+  },
+  "metrics": {
+    "mae": 29683.333333333332,
+    "mse": 1062482083.3333334,
+    "rmse": 32595.737195733636,
+    "r2": -1.2153402009072334,
+    "mean_target": 151466.66666666666
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "C:\\univ\\ML\\plug and paly\\examples\\mock_ames_10.csv",
+  "target": "SalePrice",
+  "task": "regression",
+  "model_name": "random_forest",
+  "model_params": {
+    "n_estimators": 5,
+    "random_state": 42
+  },
+  "metrics": {
+    "mae": 26266.666666666668,
+    "mse": 1012826666.6666666,
+    "rmse": 31824.937810884512,
+    "r2": -1.1118056166916106,
+    "mean_target": 151466.66666666666
+  }
+}
